@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Vietnam Customs Trade, Agricultural Exports & FTA Reference Open Dataset (2009-2026)"
+authors:
+  - name: "VNCOMMEX Trade Intelligence"
+    website: "https://vncommex.com/"
+    email: "info@vncommex.com"
+    address: "127B Le Van Duyet, Binh Thanh District"
+    city: "Ho Chi Minh City"
+    country: "VN"
+date-released: "2026-12-24"
+license: CC-BY-4.0
+url: "https://trade.vncommex.com/"
+keywords:
+  - vietnam-customs
+  - international-trade
+  - agricultural-exports
+  - hs-code
+  - free-trade-agreements
+  - evfta
+  - acfta
+  - cptpp
+  - southeast-asia

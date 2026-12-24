@@ -1,0 +1,43 @@
+{
+  "title": "Vietnam Customs Trade, Agricultural Exports & FTA Reference (2009-2026)",
+  "id": "vncommex/vietnam-customs-trade-agri-fta-2009-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "Multi-year Vietnam export/import data by partner country, commodity, province, transport mode & HS/FTA schedules",
+  "description": "Curated structured open dataset covering Vietnam international merchandise trade (2009-2026), provincial export/import turnover (2013-2026), quarterly transport modes (2018-2026), and agricultural 6-digit HS Code + FTA preferential tariffs (EVFTA, ACFTA Form E, CPTPP, RCEP, US MFN) maintained by VNCOMMEX Trade Intelligence (https://vncommex.com/ and https://trade.vncommex.com/).\n\nInteractive Tool:\n- HS Code & FTA Tariff Lookup: https://vncommex.com/hs-code-fta-lookup/",
+  "keywords": [
+    "vietnam",
+    "international trade",
+    "exports",
+    "agriculture",
+    "customs data",
+    "hs code",
+    "economics",
+    "supply chain"
+  ],
+  "resources": [
+    {
+      "path": "data/vietnam_bilateral_trade_by_country_year.csv",
+      "description": "Annual bilateral export, import, total trade, and trade balance by partner country (2009-2026 YTD Nov)."
+    },
+    {
+      "path": "data/vietnam_export_commodities_by_year.csv",
+      "description": "Annual export and import turnover by official Vietnam Customs commodity group (2009-2026 YTD Nov)."
+    },
+    {
+      "path": "data/vietnam_provincial_trade_summary_by_year.csv",
+      "description": "Annual export and import value by Vietnamese province/city with reported month count (2013-2026 YTD Nov)."
+    },
+    {
+      "path": "data/vietnam_trade_by_transport_mode_quarter.csv",
+      "description": "Quarterly merchandise trade value by transport mode (2018-Q1 to 2026-Q2)."
+    },
+    {
+      "path": "data/vietnam_agri_hs_codes_fta_reference.csv",
+      "description": "27 core Vietnam agricultural and industrial export 6-digit HS codes with EVFTA, ACFTA Form E, CPTPP, RCEP, US MFN tariffs and quarantine rules."
+    }
+  ]
+}
