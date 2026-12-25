@@ -1,6 +1,7 @@
 # Vietnam Customs Trade, Agricultural Exports & FTA Reference Open Dataset (2009–2026)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25617814.svg)](https://doi.org/10.5281/zenodo.25617814)  
 [![Interactive Portal](https://img.shields.io/badge/Portal-trade.vncommex.com-1B5E20.svg)](https://trade.vncommex.com/)
 [![HS & FTA Lookup](https://img.shields.io/badge/Tool-HS_Code_%26_FTA_Lookup-0D47A1.svg)](https://vncommex.com/hs-code-fta-lookup/)
 
